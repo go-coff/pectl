@@ -60,8 +60,8 @@ github.com/go-binfmt/elfpatch v0.6.2 h1:XS4Pk55bbbmifNYG2MWV8Y3z9865pDnQIUssYfIY
 github.com/go-binfmt/elfpatch v0.6.2/go.mod h1:Po5QPe+Ti+XnEt5NEctEJZbbUxgMP4AhWAxrUVnjocI=
 github.com/go-binfmt/fdt v0.1.0 h1:97ylWJ4PTJKb8sam1/USl+RorMMY7gG+/CB8ThCK32Y=
 github.com/go-binfmt/fdt v0.1.0/go.mod h1:ajBnc4VRX+ly2NmKW5MrQF9BlvzzPtHCu+sEkchqATg=
-github.com/go-binfmt/fwimg v0.9.5 h1:aroVbasOoftZp4mlbi/Awqll5E79qxSD6QmygbRjgsY=
-github.com/go-binfmt/fwimg v0.9.5/go.mod h1:gw5tQptA9P51pOM21GBLseeps94Z4cMjHq8pW9/Ulhs=
+github.com/go-binfmt/fwimg v0.10.0 h1:Av4rJnMhXk4wWvENhE2g3cq4x5R6wVnggcgW2hpCDso=
+github.com/go-binfmt/fwimg v0.10.0/go.mod h1:XCj5w2j90HEzz+MzLBEfPheQTUyeAocBl9o2StC21lI=
 github.com/go-coff/efipack v0.5.0 h1:UuqvkJti4/ZoOvA+dzverN1tpn5Kso9YjUG3DmEEDdo=
 github.com/go-coff/efipack v0.5.0/go.mod h1:lrtE2vJf+dY2BFKni0eeRuj3yThnHriK4Q5tyYRIhqc=
 github.com/go-coff/peln v0.6.0 h1:YfzX+khTs8Sgb6dHhH2jewSkcsPZXIVylAhKzNoBWrs=
