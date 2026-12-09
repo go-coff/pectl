@@ -58,10 +58,10 @@ github.com/foxboron/go-uefi v0.0.0-20261004203234-c7f1f57bdc6e h1:cIJMD7EY1da0Og
 github.com/foxboron/go-uefi v0.0.0-20261004203234-c7f1f57bdc6e/go.mod h1:sqQZKX1X86EAN4C07n6DcbGC/DCN36BNaX/uNvjzmfk=
 github.com/go-binfmt/elfpatch v0.6.2 h1:XS4Pk55bbbmifNYG2MWV8Y3z9865pDnQIUssYfIYhSM=
 github.com/go-binfmt/elfpatch v0.6.2/go.mod h1:Po5QPe+Ti+XnEt5NEctEJZbbUxgMP4AhWAxrUVnjocI=
-github.com/go-binfmt/fdt v0.1.0 h1:97ylWJ4PTJKb8sam1/USl+RorMMY7gG+/CB8ThCK32Y=
-github.com/go-binfmt/fdt v0.1.0/go.mod h1:ajBnc4VRX+ly2NmKW5MrQF9BlvzzPtHCu+sEkchqATg=
-github.com/go-binfmt/fwimg v0.10.0 h1:Av4rJnMhXk4wWvENhE2g3cq4x5R6wVnggcgW2hpCDso=
-github.com/go-binfmt/fwimg v0.10.0/go.mod h1:XCj5w2j90HEzz+MzLBEfPheQTUyeAocBl9o2StC21lI=
+github.com/go-binfmt/fdt v0.1.2 h1:oV7n054Vb+f5VsKhObAeaTsQczpKxiMjdV2utm80Wq8=
+github.com/go-binfmt/fdt v0.1.2/go.mod h1:ajBnc4VRX+ly2NmKW5MrQF9BlvzzPtHCu+sEkchqATg=
+github.com/go-binfmt/fwimg v0.11.0 h1:Gn6pa+bFcpif+HOUhFOhpcTtj4Z3zMc9jbF3l+MG+yw=
+github.com/go-binfmt/fwimg v0.11.0/go.mod h1:V1wSavYxPNipDlXTUHg4GLbHtVuf+2sc4yZhbu2TEAk=
 github.com/go-coff/efipack v0.5.0 h1:UuqvkJti4/ZoOvA+dzverN1tpn5Kso9YjUG3DmEEDdo=
 github.com/go-coff/efipack v0.5.0/go.mod h1:lrtE2vJf+dY2BFKni0eeRuj3yThnHriK4Q5tyYRIhqc=
 github.com/go-coff/peln v0.6.0 h1:YfzX+khTs8Sgb6dHhH2jewSkcsPZXIVylAhKzNoBWrs=
